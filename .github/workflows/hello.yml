@@ -1,12 +1,12 @@
 name: Hello
 
 on:
-  workflow_dispatch: 
+  workflow_dispatch:
 
 jobs:
   say-hello:
     runs-on: ubuntu-latest
+
     steps:
-      - name: Say Hello 
-        run: echo "hello Dosto"
-  
+      - name: Say Hello
+        run: echo "Hello Dosto"
