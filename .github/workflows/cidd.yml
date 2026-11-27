@@ -28,6 +28,6 @@ jobs:
     needs: [build,test]
     runs-on: ubuntu-latest
     steps:
-      - name: Deploy the Application
-        run: echo "Deploying the Application"
+      - name: Deploying on the machine
+        run: echo "Deploying the code"
 
