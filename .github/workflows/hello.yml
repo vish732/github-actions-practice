@@ -6,8 +6,9 @@ on:
 
 jobs:
   say-hello:
-      runs-on: ubuntu-latest
-      steps:
-      - name: Say Hello everyone
-       run: echo "hello Dosto"
+    runs-on: ubuntu-latest
+   
+    steps:
+         - name: Say Hello everyone
+          run: echo "hello Dosto"
   
